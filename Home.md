@@ -17,3 +17,7 @@ This page organizes tutorial materials for Cytoscape and Cytoscape Apps.
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | placeholder | placeholder | placeholder | placeholder | placeholder |
 | Load an existing network | Load expression data | Create a visual style using data | Selecting subnetworks | Saving Results |
+
+### Questions
+
+Contact [Cytoscape Help Desk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk) with any questions. 
