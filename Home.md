@@ -15,7 +15,7 @@ This page organizes tutorial materials for Cytoscape and Cytoscape Apps.
 
 | [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-network-data/#/) | [Loading Omics Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-omics-data/#/) | [Mapping Data to Visual Properties](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) | [Selecting subnetworks](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/selecting-subnetworks/#/) | [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/saving-results/#/) |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| placeholder | placeholder | placeholder | ![Selecting subnetworks](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/protocols/modules/selecting-subnetworks/1600px-Final_subnetwork3.png "Selecting subnetworks"){:width="500px"} | placeholder |
+|  |  |  |  |  |
 | Load an existing network | Load expression data | Create a visual style using data | Selecting subnetworks | Saving Results |
 
 ### Questions
