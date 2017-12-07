@@ -1,6 +1,6 @@
 Welcome to the cytoscape-tutorials wiki!
 
-Here you will find tutorial materials for Cytoscape and Cytoscape Apps.
+This page organizes tutorial materials for Cytoscape and Cytoscape Apps.
 
 [Cytoscape](http://www.cytoscape.org/) is an open source bioinformatics software platform for visualizing molecular interaction networks and integrating these interactions with gene expression profiles and other state data. Many apps are available for network and molecular profiling analyses, new layouts, additional file format support, scripting, and connection with databases.
 
