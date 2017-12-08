@@ -7,7 +7,7 @@ This page organizes tutorial materials for Cytoscape and Cytoscape Apps.
 ### Modules
 
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) | [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/pathway-data-visualization/#/title) | [Filtering and Editing](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-editing/#/) |
-| ----------- | ----------- | ----------- | ----------- |
+| --- | --- | --- | --- |
 | ![Basic Data Viz](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_100_0_f17605_none.png "Basic Data Visualization") | ![Functional Enrichment](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_100_0_f17605_none.png "Functional Enrichment") | ![Pathway Data Viz](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_100_0_f17605_none.png "Pathway Data Visualization") | ![Filtering and Editing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_100_0_f17605_none.png "Filtering and Editing") |
 | Presents a scenario of how expression and network data can be combined to tell a biological story | Presents a functional enrichment workflow | Presents a basic workflow for visualizing experimental data on pathways | Introduction to techniques for filtering and editing a network |
 
