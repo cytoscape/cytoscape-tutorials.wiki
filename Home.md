@@ -1,21 +1,53 @@
-Welcome to the cytoscape-tutorials wiki!
-
-This page organizes tutorial materials for Cytoscape and Cytoscape Apps.
+This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from introductory training to advanced analysis.
 
 [Cytoscape](http://www.cytoscape.org/) is an open source bioinformatics software platform for visualizing molecular interaction networks and integrating these interactions with gene expression profiles and other state data. Many apps are available for network and molecular profiling analyses, new layouts, additional file format support, scripting, and connection with databases.
 
-### Modules
-
-| [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) | [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/pathway-data-visualization/#/title) | [Filtering and Editing](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-editing/#/) |
+# Categories
+| [Data Visualization](#data-visualization) | [Importing Data](#importing-networks-and-tables) | [Network Analysis](#network-analysis) | [Exporting and Publishing](#exporting-and-publishing)  |
 | --- | --- | --- | --- |
-| ![Basic Data Viz](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Basic Data Visualization") | ![Functional Enrichment](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Functional Enrichment") | ![Pathway Data Viz](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Pathway Data Visualization") | ![Filtering and Editing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Filtering and Editing") |
-| Presents a scenario of how expression and network data can be combined to tell a biological story | Presents a functional enrichment workflow | Presents a basic workflow for visualizing experimental data on pathways | Introduction to techniques for filtering and editing a network |
+| ![Data Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Data Visualization") | ![Importing Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Importing Data")| ![Network Analysis](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Network Analysis") | ![Exporting and Publishing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_share-square-o_70_0_f17605_none.png "Exporting and Publishing") |
+| Transforming tables into network visualizations to tell a biological story |  Loading networks and datasets from a variety of sources | Using topology and graph theory to make sense of networks | Saving and sharing your work effectively |
 
+# Protocols
+## Data Visualization
+| [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | 
+| :--- |
+| Presents a scenario of how expression and network data can be combined to tell a biological story |
 
-| [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-network-data/#/) | [Loading Omics Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-omics-data/#/) | [Mapping Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) | [Selecting subnetworks](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/selecting-subnetworks/#/) | [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/saving-results/#/) |
-| ----------- | ----------- | ----------- | ----------- | ----------- |
-| ![Loading Network Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Loading Network Data") | ![Loading Omics Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Loading Omics Data") | ![Mapping Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Mapping Data") | ![Selecting Subnetworks](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Selecting Subnetworks") | ![Saving Results](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_share-square-o_70_0_f17605_none.png "Saving Results") |
-| Load an existing network | Load expression data | Create a visual style using data | Selecting subnetworks | Saving Results |
+| [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/pathway-data-visualization/#/title) | 
+| :--- |
+| Presents a basic workflow for visualizing experimental data on pathways | 
+
+| [Mapping Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) |
+| :--- | 
+| Create a visual style using data |
+
+## Importing Networks and Tables
+| [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-network-data/#/) | 
+| :--- |
+| Load an existing network | 
+
+| [Loading Omics Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-omics-data/#/) | 
+| :--- |
+| Load expression data |
+
+## Network Analysis
+| [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) |
+| :--- |
+| Presents a functional enrichment workflow |
+
+| [Filtering and Editing](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-editing/#/) |
+| :--- | 
+| Introduction to techniques for filtering and editing a network |
+
+|[Selecting subnetworks](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/selecting-subnetworks/#/) |
+| :--- | 
+| Selecting subnetworks |
+
+## Exporting and Publishing
+| [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/saving-results/#/) |
+| :--- |
+| Saving Results |
 
 ### Questions
 
