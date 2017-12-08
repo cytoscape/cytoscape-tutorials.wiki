@@ -12,11 +12,7 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | 
 | :--- |
-| Presents a scenario of how expression and network data can be combined to tell a biological story and includes these concepts:
-
-* Visualizing networks using expression data.
-* Filtering networks based on expression data.
-* Assessing expression data in the context of a biological network.|
+| Presents a scenario of how expression and network data can be combined to tell a biological story and includes these concepts: Visualizing networks using expression data, Filtering networks based on expression data and Assessing expression data in the context of a biological network.|
 
 | [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/pathway-data-visualization/#/title) | 
 | :--- |
@@ -38,18 +34,11 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 ## Network Analysis
 | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) |
 | :--- |
-| Presents a functional enrichment workflow. Key aspects covered in this tutorial are:
-
-* Retrieve Networks and Pathways
-* Integrate and Explore Your Data
-* Perform Functional Enrichment Analysis
-* Functional Interpretation and Display |
+| Presents a functional enrichment workflow. Key aspects covered in this tutorial include: Retrieving Networks and Pathways, Integrating and Exploring Your Data, Performing Functional Enrichment Analysis, Functional Interpretation and Display |
 
 | [Filtering and Editing](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-editing/#/) |
 | :--- | 
-| Introduction to techniques for filtering and editing a network, such as 
-* Apply filters to remove low-confidence edges.
-* Perform basic network edits. |
+| Introduction to techniques for filtering and editing a network, such as applying filters to remove low-confidence edges, and performing basic network edits. |
 
 |[Selecting subnetworks](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/selecting-subnetworks/#/) |
 | :--- | 
