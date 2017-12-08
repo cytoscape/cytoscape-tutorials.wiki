@@ -12,33 +12,44 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | 
 | :--- |
-| Presents a scenario of how expression and network data can be combined to tell a biological story |
+| Presents a scenario of how expression and network data can be combined to tell a biological story and includes these concepts:
+
+* Visualizing networks using expression data.
+* Filtering networks based on expression data.
+* Assessing expression data in the context of a biological network.|
 
 | [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/pathway-data-visualization/#/title) | 
 | :--- |
-| Presents a basic workflow for visualizing experimental data on pathways | 
+| Presents a basic workflow for visualizing experimental data on pathways, using the WikiPathways App and the built-in IdMapper functionality. | 
 
 | [Mapping Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) |
 | :--- | 
-| Create a visual style using data |
+| Probably the most common use of expression data in Cytoscape is to set the visual attributes of the nodes in a network according to expression data. This creates a powerful visualization, portraying functional relation and experimental response at the same time. |
 
 ## Importing Networks and Tables
 | [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-network-data/#/) | 
 | :--- |
-| Load an existing network | 
+| This tutorial describes the details of importing how to load an existing network and applying a layout. | 
 
 | [Loading Omics Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-omics-data/#/) | 
 | :--- |
-| Load expression data |
+| This tutorial describes how to load expression data from a spreadsheet, and how to link it to existing networks. |
 
 ## Network Analysis
 | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) |
 | :--- |
-| Presents a functional enrichment workflow |
+| Presents a functional enrichment workflow. Key aspects covered in this tutorial are:
+
+* Retrieve Networks and Pathways
+* Integrate and Explore Your Data
+* Perform Functional Enrichment Analysis
+* Functional Interpretation and Display |
 
 | [Filtering and Editing](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-editing/#/) |
 | :--- | 
-| Introduction to techniques for filtering and editing a network |
+| Introduction to techniques for filtering and editing a network, such as 
+* Apply filters to remove low-confidence edges.
+* Perform basic network edits. |
 
 |[Selecting subnetworks](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/selecting-subnetworks/#/) |
 | :--- | 
