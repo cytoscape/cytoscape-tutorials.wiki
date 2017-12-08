@@ -23,31 +23,32 @@ This page organizes tutorial materials for Cytoscape and Cytoscape Apps.
 | [Mapping Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) |
 | :--- | 
 | Create a visual style using data |
+
 ## Importing Networks and Tables
 | [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-network-data/#/) | 
-| ----------- |
+| :--- |
 | Load an existing network | 
 
 | [Loading Omics Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-omics-data/#/) | 
-| ----------- |
+| :--- |
 | Load expression data |
 
 ## Network Analysis
 | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) |
-| --- |
+| :--- |
 | Presents a functional enrichment workflow |
 
 | [Filtering and Editing](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-editing/#/) |
-| --- | 
+| :--- | 
 | Introduction to techniques for filtering and editing a network |
 
 |[Selecting subnetworks](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/selecting-subnetworks/#/) |
-| --- | 
+| :--- | 
 | Selecting subnetworks |
 
 ## Exporting and Publishing
 | [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/saving-results/#/) |
-| ----------- |
+| :--- |
 | Saving Results |
 
 ### Questions
