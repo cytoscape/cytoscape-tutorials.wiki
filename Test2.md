@@ -13,15 +13,15 @@ This page organizes tutorial materials for Cytoscape and Cytoscape Apps.
 # Protocols
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | 
-| --- |
+| :--- |
 | Presents a scenario of how expression and network data can be combined to tell a biological story |
 
 | [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/pathway-data-visualization/#/title) | 
-| --- |
+| :--- |
 | Presents a basic workflow for visualizing experimental data on pathways | 
 
 | [Mapping Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) |
-| --- | 
+| :--- | 
 | Create a visual style using data |
 ## Importing Networks and Tables
 | [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-network-data/#/) | 
