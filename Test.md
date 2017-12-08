@@ -31,15 +31,6 @@ This page organizes tutorial materials for Cytoscape and Cytoscape Apps.
 | ----------- |
 | Saving Results |
 
-| [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/saving-results/#/) |
-| ----------- |
-| Saving Results |
-
-| [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/saving-results/#/) |
-| ----------- |
-| Saving Results |
-
-
 ### Questions
 
 Contact [Cytoscape Help Desk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk) with any questions. 
