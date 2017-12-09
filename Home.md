@@ -12,7 +12,7 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | 
 | :--- |
-| Presents a scenario of how expression and network data can be combined to tell a biological story and includes these concepts: Visualizing networks using expression data, Filtering networks based on expression data and Assessing expression data in the context of a biological network.|
+| Presents a scenario of how expression and network data can be combined to tell a biological story and includes these concepts: Visualizing networks using expression data, filtering networks based on expression data and assessing expression data in the context of a biological network.|
 
 | [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/pathway-data-visualization/#/title) | 
 | :--- |
@@ -20,21 +20,21 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 
 | [Mapping Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) |
 | :--- | 
-| Probably the most common use of expression data in Cytoscape is to set the visual attributes of the nodes in a network according to expression data. This creates a powerful visualization, portraying functional relation and experimental response at the same time. |
+| Outlines the common use of expression data in Cytoscape to set the visual attributes of the nodes in a network. The result is a powerful visualization, portraying functional relation and experimental response at the same time. |
 
 ## Importing Networks and Tables
 | [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-network-data/#/) | 
 | :--- |
-| This tutorial describes the details of importing how to load an existing network and applying a layout. | 
+| This tutorial describes the details of importing an existing network and applying a layout. | 
 
 | [Loading Omics Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-omics-data/#/) | 
 | :--- |
-| This tutorial describes how to load expression data from a spreadsheet, and how to link it to existing networks. |
+| This tutorial describes how to load expression data from a spreadsheet, and how to link it to already loaded networks. |
 
 ## Network Analysis
 | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) |
 | :--- |
-| Presents a functional enrichment workflow. Key aspects covered in this tutorial include: Retrieving Networks and Pathways, Integrating and Exploring Your Data, Performing Functional Enrichment Analysis, Functional Interpretation and Display |
+| Presents a functional enrichment workflow. Key aspects covered in this tutorial include: Retrieving networks and pathways, integrating and exploring your data, performing functional enrichment analysis, and functional interpretation and display. |
 
 | [Filtering and Editing](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-editing/#/) |
 | :--- | 
@@ -42,12 +42,12 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 
 |[Selecting subnetworks](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/selecting-subnetworks/#/) |
 | :--- | 
-| Selecting subnetworks |
+| Introduction to the technique of selecting subnetworks to assist with functional interpretation of the network. |
 
 ## Exporting and Publishing
 | [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/saving-results/#/) |
 | :--- |
-| Saving Results |
+| Overview of options for saving and exporting results from Cytoscape. |
 
 ### Questions
 
