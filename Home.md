@@ -53,4 +53,6 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 
 ### Questions
 
-Contact [Cytoscape Help Desk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk) with any questions. 
+Contact [Cytoscape Help Desk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk) with any questions about Cytoscape usage. 
+
+To report any issues with the tutorial content, click "Issues" above and open a new issue.
