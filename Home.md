@@ -1,4 +1,4 @@
-<img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/Cytoscape.png" width="350">
+<img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/Cytoscape_3_tutorials_1000.png" width="350">
 
 This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from introductory training to advanced analysis.
 
