@@ -10,6 +10,12 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 | ![Data Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Data Visualization") | ![Importing Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Importing Data")| ![Network Analysis](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Network Analysis") | ![Exporting and Publishing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_share-square-o_70_0_f17605_none.png "Exporting and Publishing") |
 | Transforming tables into network visualizations to tell a biological story |  Loading networks and datasets from a variety of sources | Using topology and graph theory to make sense of networks | Saving and sharing your work effectively |
 
+You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the end of the base url and then print or save to PDF in *landscape* orientation for the best result, e.g., 
+```
+https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/?print-pdf
+```
+
+
 # Protocols
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | 
