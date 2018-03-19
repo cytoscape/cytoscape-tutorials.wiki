@@ -7,7 +7,7 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 # Getting Started
 | [Tour of Cytoscape](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/tour-of-cytoscape/#/) | 
 | :--- |
-| ![Tour of Cytoscape](font-awesome_4-7-0_map-marker_50_0_f17605_none.png) **New to Cytoscape?** Our "Tour of Cytoscape" tutorial gives you a high-level introduction to Cytoscape's capabilities and features, and directs you to detailed training content for each step.|
+| ![Tour of Cytoscape](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png) **New to Cytoscape?** Our "Tour of Cytoscape" tutorial gives you a high-level introduction to Cytoscape's capabilities and features, and directs you to detailed training content for each step.|
 
 # Categories
 | [Data Visualization](#data-visualization) | [Importing Data](#importing-networks-and-tables) | [Network Analysis](#network-analysis) | [Exporting and Publishing](#exporting-and-publishing)  |
