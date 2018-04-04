@@ -49,13 +49,9 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Presents a functional enrichment workflow. Key aspects covered in this tutorial include: Retrieving networks and pathways, integrating and exploring your data, performing functional enrichment analysis, and functional interpretation and display. |
 
-| [Filtering and Editing](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-editing/#/) |
+| [Filtering by Selection](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-by-selection/#/) |
 | :--- | 
 | Introduction to techniques for filtering and editing a network, such as applying filters to remove low-confidence edges, and performing basic network edits. |
-
-|[Selecting subnetworks](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/selecting-subnetworks/#/) |
-| :--- | 
-| Introduction to the technique of selecting subnetworks to assist with functional interpretation of the network. |
 
 ## Exporting and Publishing
 | [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/saving-results/#/) |
