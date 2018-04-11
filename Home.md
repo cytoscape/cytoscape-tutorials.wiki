@@ -31,9 +31,14 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Presents a basic workflow for visualizing experimental data on pathways, using the WikiPathways App and the built-in IdMapper functionality. | 
 
-| [Mapping Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) |
+| [Visualizing Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/mapping-data/#/) |
 | :--- | 
 | Outlines the common use of expression data in Cytoscape to set the visual attributes of the nodes in a network. The result is a powerful visualization, portraying functional relation and experimental response at the same time. |
+
+| [Network Layout](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/network-layout/#/) |
+| :--- | 
+| Overview of automatic layout algorithms in Cytoscape and how to apply layouts. |
+
 
 ## Importing Networks and Tables
 | [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/loading-network-data/#/) | 
