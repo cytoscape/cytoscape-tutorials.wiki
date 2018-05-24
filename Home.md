@@ -11,7 +11,7 @@ Our protocols are organized into categories below. For a complete list of protoc
 | :--- |
 | **New to Cytoscape?** Our "Tour of Cytoscape" tutorial gives you a high-level introduction to Cytoscape's capabilities and features, and directs you to detailed training content for each step.|
 
-## Recommended Exercises
+### Recommended Exercises
 | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) | 
 | :--- | :--- |
 | Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. | Presents a functional enrichment workflow, including: Finding networks and pathways, integrating and exploring data, performing and displaying functional enrichment analysis. |
