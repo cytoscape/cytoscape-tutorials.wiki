@@ -7,13 +7,18 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 Our protocols are organized into categories below. For a complete list of protocols, presentations, modules and more, see the **[complete list](https://cytoscape.github.io/cytoscape-tutorials/contents/#/)**.
 
 # Getting Started
-| [Tour of Cytoscape](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/tour-of-cytoscape/#/) | 
+| <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Tour of Cytoscape](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/tour-of-cytoscape/#/) | 
 | :--- |
-| ![Tour of Cytoscape](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png) **New to Cytoscape?** Our "Tour of Cytoscape" tutorial gives you a high-level introduction to Cytoscape's capabilities and features, and directs you to detailed training content for each step.|
+| **New to Cytoscape?** Our "Tour of Cytoscape" tutorial gives you a high-level introduction to Cytoscape's capabilities and features, and directs you to detailed training content for each step.|
+
+## Recommended Exercises
+| <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) | 
+| :--- | :--- |
+| Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. | Presents a functional enrichment workflow, including: Finding networks and pathways, integrating and exploring data, performing and displaying functional enrichment analysis. |
 
 # Categories
 | [Data Visualization](#data-visualization) | [Importing Data](#importing-networks-and-tables) | [Network Analysis](#network-analysis) | [Exporting and Publishing](#exporting-and-publishing)  |
-| --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: |
 | ![Data Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Data Visualization") | ![Importing Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Importing Data")| ![Network Analysis](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Network Analysis") | ![Exporting and Publishing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_share-square-o_70_0_f17605_none.png "Exporting and Publishing") |
 | Transforming tables into network visualizations to tell a biological story |  Loading networks and datasets from a variety of sources | Using topology and graph theory to make sense of networks | Saving and sharing your work effectively |
 
@@ -27,7 +32,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/basic-data-visualization/#/) | 
 | :--- |
-| Presents a scenario of how expression and network data can be combined to tell a biological story and includes these concepts: Visualizing networks using expression data, filtering networks based on expression data and assessing expression data in the context of a biological network.|
+| Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. |
 
 | [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/pathway-data-visualization/#/title) | 
 | :--- |
@@ -54,7 +59,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 ## Network Analysis
 | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/functional-enrichment/#/) |
 | :--- |
-| Presents a functional enrichment workflow. Key aspects covered in this tutorial include: Retrieving networks and pathways, integrating and exploring your data, performing functional enrichment analysis, and functional interpretation and display. |
+|  Presents a functional enrichment workflow, including: Finding networks and pathways, integrating and exploring data, performing and displaying functional enrichment analysis. |
 
 | [Filtering by Selection](https://cytoscape.github.io/cytoscape-tutorials/protocols/modules/filtering-by-selection/#/) |
 | :--- | 
