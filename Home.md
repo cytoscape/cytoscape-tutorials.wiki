@@ -17,10 +17,10 @@ Our protocols are organized into categories below. Complete listings are availab
 | Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. | Presents a functional enrichment workflow, including: Finding networks and pathways, integrating and exploring data, performing and displaying functional enrichment analysis. |
 
 # Categories
-| [Data Visualization](#data-visualization) | [Importing Data](#importing-networks-and-tables) | [Network Analysis](#network-analysis) | [Exporting and Publishing](#exporting-and-publishing)  |
-| :---: | :---: | :---: | :---: |
-| ![Data Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Data Visualization") | ![Importing Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Importing Data")| ![Network Analysis](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Network Analysis") | ![Exporting and Publishing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_share-square-o_70_0_f17605_none.png "Exporting and Publishing") |
-| Transforming tables into network visualizations to tell a biological story |  Loading networks and datasets from a variety of sources | Using topology and graph theory to make sense of networks | Saving and sharing your work effectively |
+| [Cytoscape Apps](#cytoscape-apps) | [Data Visualization](#data-visualization) | [Importing Data](#importing-networks-and-tables) | [Network Analysis](#network-analysis) | [Exporting and Publishing](#exporting-and-publishing)  |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Cytoscape Apps](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png "Cytoscape Apps") | ![Data Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Data Visualization") | ![Importing Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Importing Data")| ![Network Analysis](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Network Analysis") | ![Exporting and Publishing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_share-square-o_70_0_f17605_none.png "Exporting and Publishing") |
+| How to use apps in your research | Transforming tables into network biology visualizations |  Loading networks and datasets from a variety of sources | Using topology and graph theory to make sense of networks | Saving and sharing your work effectively |
 
 #### Sharing
 Please feel free to use, share, copy or adapt any of the training materials you find here. They are all implicitly published under the CC0 waiver for maximum reuse potential.
@@ -29,14 +29,19 @@ Please feel free to use, share, copy or adapt any of the training materials you 
 You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the end of the base url ([example](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/?print-pdf)) and then print or save as PDF in *landscape* orientation for the best result.
 
 # Protocols
+## Cytoscape Apps
+| [stringApp](https://cytoscape.github.io/cytoscape-tutorials/protocols/stringApp/#/) | 
+| :--- |
+| Provides exercises for importing networks from the STRING database via simple queries from within Cytoscape, as well as layout, data overlays, enrichment analysis and more. |
+
+| [WikiPathways App](https://cytoscape.github.io/cytoscape-tutorials/protocols/pathway-data-visualization/#/) | 
+| :--- |
+| Presents a basic workflow for visualizing experimental data on pathways from WikiPathways and using the built-in ID mapping functionality of Cytoscape to support data overlays. | 
+
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/#/) | 
 | :--- |
 | Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. |
-
-| [Pathway Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/pathway-data-visualization/#/title) | 
-| :--- |
-| Presents a basic workflow for visualizing experimental data on pathways, using the WikiPathways App and the built-in IdMapper functionality. | 
 
 | [Visualizing Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/mapping-data/#/) |
 | :--- | 
