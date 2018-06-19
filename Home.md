@@ -4,7 +4,7 @@ This is a collection of protocols for Cytoscape and Cytoscape Apps, ranging from
 
 [Cytoscape](http://www.cytoscape.org/) is an open source bioinformatics software platform for visualizing molecular interaction networks and integrating these interactions with gene expression profiles and other state data. Many apps are available for network and molecular profiling analyses, new layouts, additional file format support, scripting, and connection with databases.
 
-Our protocols are organized into categories below. Complete listings are available here:  **[presentations](https://cytoscape.github.io/cytoscape-tutorials/contents/#/presentations)** and **[protocols](https://cytoscape.github.io/cytoscape-tutorials/contents/#/protocols)**.
+Our protocols are organized into categories below. Complete listings are available here:  **[presentations](https://cytoscape.github.io/cytoscape-tutorials/contents/#/presentations)**,   **[modules](https://cytoscape.github.io/cytoscape-tutorials/contents/#/modules)** and **[protocols](https://cytoscape.github.io/cytoscape-tutorials/contents/#/protocols)**.
 
 # Getting Started
 | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Tour of Cytoscape](https://cytoscape.github.io/cytoscape-tutorials/protocols/tour-of-cytoscape/#/) | 
