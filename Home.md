@@ -34,7 +34,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Provides exercises for importing networks from the STRING database via simple queries from within Cytoscape, as well as layout, data overlays, enrichment analysis and more. |
 
-| [WikiPathways App](https://cytoscape.github.io/cytoscape-tutorials/protocols/pathway-data-visualization/#/) | 
+| [WikiPathways App](https://cytoscape.github.io/cytoscape-tutorials/protocols/wikipathways-app/#/) | 
 | :--- |
 | Presents a basic workflow for visualizing experimental data on pathways from WikiPathways and using the built-in ID mapping functionality of Cytoscape to support data overlays. | 
 
