@@ -78,6 +78,11 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Overview of options for saving and exporting results from Cytoscape. |
 
+## Cytoscape Automation
+| [Using Rcy3 ](https://cytoscape.github.io/cytoscape-tutorials/protocols/BIOC2018-RCy3-intro/#/) |
+| :--- |
+| Introduction to using [Bioconductor package RCy3](https://bioconductor.org/packages/release/bioc/html/RCy3.html) to directly communicate with Cytoscape from R. Three use cases are demonstrated including querying existing interaction databases with a set of genes to create network, creating a correlation network using aMatReader, and a basic enrichment anlaysis. Workshop given at [BIOC2018](http://bioc2018.bioconductor.org/). |
+
 ### Questions
 
 Contact [Cytoscape Help Desk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk) with any questions about Cytoscape usage. 
