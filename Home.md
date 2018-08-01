@@ -71,7 +71,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 
 | [EnrichmentMap Pipeline](https://cytoscape.github.io/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/)|
 | :-- |
-| A step-by-step protocol explaining how to complete pathway enrichment analysis using [g:Profiler](https://biit.cs.ut.ee/gprofiler/) (filtered gene list) and [GSEA](http://software.broadinstitute.org/gsea/index.jsp) (unfiltered, whole genome, ranked gene list), followed by visualization and interpretation using [EnrichmentMap](http://apps.cytoscape.org/apps/enrichmentmap).|
+| A step-by-step protocol explaining how to complete pathway enrichment analysis using [g:Profiler](https://biit.cs.ut.ee/gprofiler/) (filtered gene list) and [GSEA](http://software.broadinstitute.org/gsea/index.jsp) (unfiltered, whole genome, ranked gene list), followed by visualization and interpretation using [EnrichmentMap](http://apps.cytoscape.org/apps/enrichmentmap) in Cytoscape.|
 
 ## Exporting and Publishing
 | [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/saving-results/#/) |
