@@ -50,6 +50,9 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- | 
 | Overview of automatic layout algorithms in Cytoscape and how to apply layouts. |
 
+| [Custom Graphics and Labels](https://cytoscape.github.io/cytoscape-tutorials/protocols/custom-enhanced-graphics-style/#/) |
+| :--- | 
+| Overview of using Custom Graphics to add graphs, charts and other graphics to nodes. |
 
 ## Importing Networks and Tables
 | [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/loading-network-data/#/) | 
