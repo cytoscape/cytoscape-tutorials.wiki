@@ -15,16 +15,26 @@ For Cytoscape automation documentation and sample scripts, see [Cytoscape automa
 | :--- | :--- |
 | Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. | Presents a functional enrichment workflow, including: Finding networks and pathways, integrating and exploring data, performing and displaying functional enrichment analysis. |
 
-# Categories
+# [Protocols](#protocols)
 | [Cytoscape Apps](#cytoscape-apps) | [Data Visualization](#data-visualization) | [Importing Data](#importing-networks-and-tables) | [Network Analysis](#network-analysis) | [Exporting and Publishing](#exporting-and-publishing)  |
 | :---: | :---: | :---: | :---: | :---: |
 | ![Cytoscape Apps](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_plus-square_70_0_f17605_none.png "Cytoscape Apps") | ![Data Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Data Visualization") | ![Importing Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Importing Data")| ![Network Analysis](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Network Analysis") | ![Exporting and Publishing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_share-square-o_70_0_f17605_none.png "Exporting and Publishing") |
 | How to use apps in your research | Transforming tables into network biology visualizations |  Loading networks and datasets from a variety of sources | Using topology and graph theory to make sense of networks | Saving and sharing your work effectively |
 
-#### Sharing
+# [Presentations](#presentations) 
+| [Introduction](#introduction) | [Visualization](#visualization) | [Proteomics](#proteomics) | [Modules](#modules) |
+| :---: | :---: | :---: | :---: |
+| ![Introduction](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_plus-square_70_0_f17605_none.png "Introduction") | ![Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Visualization") | ![Proteomics](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Proteomics")| ![Modules](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Modules") |
+| Introductory presentations | Visualization of networks and data |  Proteomics in Cytoscape | Presentation modules |
+
+# Join the Community
+### Create your own Cytoscape protocol
+Learn how to create your own Cytoscape protocol using our [Making Cytoscape Tutorials](https://cytoscape.org/cytoscape-tutorials/protocols/making-tutorials/#/) protocol.
+
+### Sharing
 Please feel free to use, share, copy or adapt any of the training materials you find here. They are all implicitly published under the CC0 waiver for maximum reuse potential.
 
-#### PDFs
+### PDFs
 You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the end of the base url ([example](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/?print-pdf)) and then print or save as PDF in *landscape* orientation for the best result.
 
 # Protocols
@@ -81,6 +91,11 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Overview of options for saving and exporting results from Cytoscape. |
 
+# Presentations
+## Introduction
+## Visualization 
+## Proteomics
+## Modules
 
 ### Questions
 
