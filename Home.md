@@ -93,8 +93,28 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 
 # Presentations
 ## Introduction
+|[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2018-ucsf.html#/)|
+| :--- |
+| Cytoscape and Network Biology: an Introduction |
+
 ## Visualization 
+|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2018-sib#/)|
+| :--- |
+| Data Visualization with Cytoscape. Understand the major applications of network biology; Import your data into Cytoscape; Learn some approaches to effective network visualizations; Master network layouts and data visualization; Learn some of the advanced features of network visualization in Cytoscape; Know where to find relevant Cytoscape apps and tutorials |
+
+|[Network Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/network-visualization.html#/2)|
+| :--- |
+| Network Visualization with Cytoscape. Identify relevant types and sources of networks; various approaches to network visualization; when and how to use Cytoscape; publish, share and export networks online |
+
+|[Cytoscape and STRING](https://cytoscape.org/cytoscape-tutorials/presentations/cytoscape-and-string-2018-cpr#/)|
+| :--- |
+| Visualizing and Analyzing Biological Networks with STRING and Cytoscape |
+
 ## Proteomics
+|[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/embo-ppi-2018-rome#/)|
+| :--- |
+| Computational analysis of protein-protein interactions: Sequences, networks and diseases |
+
 ## Modules
 | [Intro to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/modules/intro-cytoscape/index.html#/) |
 | :--- |
