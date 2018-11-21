@@ -24,7 +24,7 @@ For Cytoscape automation documentation and sample scripts, see [Cytoscape automa
 # [Presentations](#presentations) 
 | [Introduction](#introduction) | [Visualization](#visualization) | [Proteomics](#proteomics) | [Modules](#modules) |
 | :---: | :---: | :---: | :---: |
-| ![Introduction](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_plus-square_70_0_f17605_none.png "Introduction") | ![Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Visualization") | ![Proteomics](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Proteomics")| ![Modules](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Modules") |
+| ![Introduction](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png "Introduction") | ![Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Visualization") | ![Proteomics](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Proteomics")| ![Modules](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/material-icons_3-0-1_view-module_70_0_f17605_none.png "Modules") |
 | Introductory presentations | Visualization of networks and data |  Proteomics in Cytoscape | Presentation modules |
 
 # Join the Community
