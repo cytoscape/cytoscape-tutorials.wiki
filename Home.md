@@ -124,6 +124,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 |Enriching PPI networks with complexes|
 
+|[Group Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/modules/group-visualization/index.html#/)|
+| :--- |
+|Working with Groups in Cytoscape|
+
 |[Ten Simple Rules](https://cytoscape.org/cytoscape-tutorials/presentations/modules/ten-simple-rules/index.html#/)|
 | :--- |
 |Ten Simple Rules|
