@@ -95,74 +95,74 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 ## Introduction
 |[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2018-ucsf.html#/)|
 | :--- |
-| Cytoscape and Network Biology: an Introduction |
+| Cytoscape and Network Biology: an Introduction. Review of the major applications of network biology; introduction to finding relevant networks and pathways; data import; network analyses; network layout and visualization. |
 
 ## Visualization 
 |[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2018-sib#/)|
 | :--- |
-| Data Visualization with Cytoscape. Understand the major applications of network biology; Import your data into Cytoscape; Learn some approaches to effective network visualizations; Master network layouts and data visualization; Learn some of the advanced features of network visualization in Cytoscape; Know where to find relevant Cytoscape apps and tutorials |
+| Data Visualization with Cytoscape. Understand the major applications of network biology; Import your data into Cytoscape; Learn some approaches to effective network visualizations; Master network layouts and data visualization; Learn some of the advanced features of network visualization in Cytoscape; Know where to find relevant Cytoscape apps and tutorials. |
 
 |[Network Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/network-visualization.html#/2)|
 | :--- |
-| Network Visualization with Cytoscape. Identify relevant types and sources of networks; various approaches to network visualization; when and how to use Cytoscape; publish, share and export networks online |
+| Network Visualization with Cytoscape. Identify relevant types and sources of networks; various approaches to network visualization; when and how to use Cytoscape; publish, share and export networks online. |
 
 |[Cytoscape and STRING](https://cytoscape.org/cytoscape-tutorials/presentations/cytoscape-and-string-2018-cpr#/)|
 | :--- |
-| Visualizing and Analyzing Biological Networks with STRING and Cytoscape |
+| Visualizing and Analyzing Biological Networks with STRING and Cytoscape. |
 
 ## Proteomics
 |[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/embo-ppi-2018-rome#/)|
 | :--- |
-| Computational analysis of protein-protein interactions: Sequences, networks and diseases |
+| Computational analysis of protein-protein interactions: Sequences, networks and diseases. |
 
 ## Modules
 | [Intro to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/modules/intro-cytoscape/index.html#/) |
 | :--- |
-|Introduction to Cytoscape|
+| Introduction to Cytoscape including Cytoscape Apps, network and data loading and exporting visualizations. |
 
 | [Intro to Network Biology](https://cytoscape.org/cytoscape-tutorials/presentations/modules/intro-network-biology/index.html#/)|
 | :--- |
-|Introduction to Network Biology|
+| Introduction to Network Biology. Review of networks applications in research. |
 
 | [Finding Network Data](https://cytoscape.org/cytoscape-tutorials/presentations/modules/finding-network-data/index.html#/)|
 | :--- |
-|Finding Network Data|
+| Finding Network Data. Review of public network and pathway databases accessible from Cytoscape. |
 
 | [Network Analysis](https://cytoscape.org/cytoscape-tutorials/presentations/modules/network-analysis/index.html#/) |
 | :--- |
-|Network Analysis|
+| Network Analysis. Review of analytical approaches and tools. |
 
 |[Network Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/modules/network-visualization/index.html#/) |
 | :--- |
-|Network Visualization|
+| Network Visualization. Network depiction, data mapping, layouts and animation. |
 
 |[Advanced Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/modules/advanced-visualization/index.html#/)|
 | :--- |
-|Advanced Visualization|
+| Advanced Visualization: Tips and tricks. |
 
 |[Complexes](https://cytoscape.org/cytoscape-tutorials/presentations/modules/complexes/index.html#/)|
 | :--- |
-|Enriching PPI networks with complexes|
+| Enriching PPI networks with complexes: Sources of protein complex data and using complex data in Cytoscape. |
 
 |[Group Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/modules/group-visualization/index.html#/)|
 | :--- |
-|Working with Groups in Cytoscape|
+| Working with Groups in Cytoscape. Manipulating groups, groups visualization and configuration. |
 
 |[Ten Simple Rules](https://cytoscape.org/cytoscape-tutorials/presentations/modules/ten-simple-rules/index.html#/)|
 | :--- |
-|Ten Simple Rules|
+| From *Ten simple rules to create biological network figures for communication* (manuscript in review) . |
 
 |[Network Taxonomy](https://cytoscape.org/cytoscape-tutorials/presentations/modules/network-taxonomy/index.html#/)|
 | :--- |
-|Network Taxonomy|
+| Network Taxonomy. Pathways, Interactions and Similarity. |
 
 |[Network Visualization Challenge](https://cytoscape.org/cytoscape-tutorials/presentations/modules/network-challenge/index.html#/)|
 | :--- |
-|Network Visualization Challenge|
+| Making sense out of biological networks. |
 
 |[PPI Data Sources](https://cytoscape.org/cytoscape-tutorials/presentations/modules/data-sources/index.html#/)|
 | :--- |
-|PPI Data Sources|
+| PPI Data Sources. Reviews public sources of PPI data, including relevant experimental techniques, computational techniques and public repositories. |
 
 ### Questions
 
