@@ -15,7 +15,7 @@ For Cytoscape automation documentation and sample scripts, see [Cytoscape automa
 | :--- | :--- |
 | Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. | Presents a functional enrichment workflow, including: Finding networks and pathways, integrating and exploring data, performing and displaying functional enrichment analysis. |
 
-# [Protocols](#protocols)
+# [Protocols](#protocols-1)
 | [Cytoscape Apps](#cytoscape-apps) | [Data Visualization](#data-visualization) | [Importing Data](#importing-networks-and-tables) | [Network Analysis](#network-analysis) | [Exporting and Publishing](#exporting-and-publishing)  |
 | :---: | :---: | :---: | :---: | :---: |
 | ![Cytoscape Apps](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_plus-square_70_0_f17605_none.png "Cytoscape Apps") | ![Data Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Data Visualization") | ![Importing Data](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_download_70_0_f17605_none.png "Importing Data")| ![Network Analysis](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Network Analysis") | ![Exporting and Publishing](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_share-square-o_70_0_f17605_none.png "Exporting and Publishing") |
