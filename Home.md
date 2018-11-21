@@ -87,7 +87,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | A step-by-step protocol explaining how to complete pathway enrichment analysis using [g:Profiler](https://biit.cs.ut.ee/gprofiler/) (filtered gene list) and [GSEA](http://software.broadinstitute.org/gsea/index.jsp) (unfiltered, whole genome, ranked gene list), followed by visualization and interpretation using [EnrichmentMap](http://apps.cytoscape.org/apps/enrichmentmap) in Cytoscape.|
 
 ## Exporting and Publishing
-| [Saving Results ](https://cytoscape.github.io/cytoscape-tutorials/protocols/saving-results/#/) |
+| [Saving Results](https://cytoscape.github.io/cytoscape-tutorials/protocols/saving-results/#/) |
 | :--- |
 | Overview of options for saving and exporting results from Cytoscape. |
 
@@ -96,6 +96,49 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 ## Visualization 
 ## Proteomics
 ## Modules
+| [Intro to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/modules/intro-cytoscape/index.html#/) |
+| :--- |
+|Introduction to Cytoscape|
+
+| [Intro to Network Biology](https://cytoscape.org/cytoscape-tutorials/presentations/modules/intro-network-biology/index.html#/)|
+| :--- |
+|Introduction to Network Biology|
+
+| [Finding Network Data](https://cytoscape.org/cytoscape-tutorials/presentations/modules/finding-network-data/index.html#/)|
+| :--- |
+|Finding Network Data|
+
+| [Network Analysis](https://cytoscape.org/cytoscape-tutorials/presentations/modules/network-analysis/index.html#/) |
+| :--- |
+|Network Analysis|
+
+|[Network Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/modules/network-visualization/index.html#/) |
+| :--- |
+|Network Visualization|
+
+|[Advanced Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/modules/advanced-visualization/index.html#/)|
+| :--- |
+|Advanced Visualization|
+
+|[Complexes](https://cytoscape.org/cytoscape-tutorials/presentations/modules/complexes/index.html#/)|
+| :--- |
+|Enriching PPI networks with complexes|
+
+|[Ten Simple Rules](https://cytoscape.org/cytoscape-tutorials/presentations/modules/ten-simple-rules/index.html#/)|
+| :--- |
+|Ten Simple Rules|
+
+|[Network Taxonomy](https://cytoscape.org/cytoscape-tutorials/presentations/modules/network-taxonomy/index.html#/)|
+| :--- |
+|Network Taxonomy|
+
+|[Network Visualization Challenge](https://cytoscape.org/cytoscape-tutorials/presentations/modules/network-challenge/index.html#/)|
+| :--- |
+|Network Visualization Challenge|
+
+|[PPI Data Sources](https://cytoscape.org/cytoscape-tutorials/presentations/modules/data-sources/index.html#/)|
+| :--- |
+|PPI Data Sources|
 
 ### Questions
 
