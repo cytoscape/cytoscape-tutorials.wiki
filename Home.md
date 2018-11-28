@@ -111,7 +111,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | Visualizing and Analyzing Biological Networks with STRING and Cytoscape. |
 
 ## Proteomics
-|[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/embo-ppi-2018-rome#/)|
+|[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/embo-ppi-2018-rome#/) - EMBO, Rome, October 2018|
 | :--- |
 | Computational analysis of protein-protein interactions: Sequences, networks and diseases. |
 
