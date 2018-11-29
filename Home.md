@@ -22,10 +22,10 @@ For Cytoscape automation documentation and sample scripts, see [Cytoscape automa
 | How to use apps in your research | Transforming tables into network biology visualizations |  Loading networks and datasets from a variety of sources | Using topology and graph theory to make sense of networks | Saving and sharing your work effectively |
 
 # [Presentations](#presentations-1) 
-| [Introduction](#introduction) | [Visualization](#visualization) | [Proteomics](#proteomics) | [Modules](#modules) |
-| :---: | :---: | :---: | :---: |
-| ![Introduction](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png "Introduction") | ![Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Visualization") | ![Proteomics](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Proteomics")| ![Modules](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/material-icons_3-0-1_view-module_70_0_f17605_none.png "Modules") |
-| Introductory presentations | Visualization of networks and data |  Proteomics in Cytoscape | Presentation modules |
+| [Introduction](#introduction) | [Visualization](#visualization) | [Proteomics](#proteomics) | [Automation](#automation) | [Modules](#modules) | 
+| :---: | :---: | :---: | :---: | :---: |
+| ![Introduction](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png "Introduction") | ![Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Visualization") | ![Proteomics](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Proteomics")| ![Automation](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-mfizz_2-3_script_70_0_f17605_none.png "Automation") | ![Modules](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/material-icons_3-0-1_view-module_70_0_f17605_none.png "Modules") | 
+| Introductory presentations | Visualization of networks and data |  Proteomics in Cytoscape | Automation presentations | Presentation modules | 
 
 # Join the Community
 ### Create your own Cytoscape protocol
@@ -98,7 +98,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | Cytoscape and Network Biology: an Introduction. Review of the major applications of network biology; introduction to finding relevant networks and pathways; data import; network analyses; network layout and visualization. |
 
 ## Visualization 
-|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2018-sib#/) - Swiss Institute of Bioinformatics, Lausanne, November 2018|
+|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2018-sib#/) - SIB, Lausanne, November 2018|
 | :--- |
 | Data Visualization with Cytoscape. Understand the major applications of network biology; Import your data into Cytoscape; Learn some approaches to effective network visualizations; Master network layouts and data visualization; Learn some of the advanced features of network visualization in Cytoscape; Know where to find relevant Cytoscape apps and tutorials. |
 
@@ -114,6 +114,11 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 |[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/embo-ppi-2018-rome#/) - EMBO, Rome, October 2018|
 | :--- |
 | Computational analysis of protein-protein interactions: Sequences, networks and diseases. |
+
+## Automation
+|[Advanced Automation in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2018-sib.html#/) - SIB, Lausanne, October 2018|
+| :--- |
+| Programmatic control over Cytoscape; Integrate Cytoscape into bioinformatics pipelines; Publish, share and export networks online. |
 
 ## Modules
 | [Intro to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/modules/intro-cytoscape/index.html#/) |
