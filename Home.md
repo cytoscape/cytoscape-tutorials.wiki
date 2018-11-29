@@ -120,6 +120,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Programmatic control over Cytoscape; Integrate Cytoscape into bioinformatics pipelines; Publish, share and export networks online. |
 
+|[Cytoscape Automation in R using Rcy3](https://cytoscape.org/cytoscape-tutorials/presentations/bioc2018_Rcy3_intro.html#/) - BioC, 2018, Toronto|
+| :--- |
+| Cytoscape Automation in R using Rcy3 |
+
 ## Modules
 | [Intro to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/modules/intro-cytoscape/index.html#/) |
 | :--- |
