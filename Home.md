@@ -22,10 +22,10 @@ For Cytoscape automation documentation and sample scripts, see [Cytoscape automa
 | How to use apps in your research | Transforming tables into network biology visualizations |  Loading networks and datasets from a variety of sources | Using topology and graph theory to make sense of networks | Saving and sharing your work effectively |
 
 # [Presentations](#presentations-1) 
-| [Introduction](#introduction) | [Visualization](#visualization) | [Proteomics](#proteomics) | [Automation](#automation) | [Modules](#modules) | 
-| :---: | :---: | :---: | :---: | :---: |
-| ![Introduction](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png "Introduction") | ![Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Visualization") | ![Proteomics](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_gears_70_0_f17605_none.png "Proteomics")| ![Automation](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-mfizz_2-3_script_70_0_f17605_none.png "Automation") | ![Modules](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/material-icons_3-0-1_view-module_70_0_f17605_none.png "Modules") | 
-| Introductory presentations | Visualization of networks and data |  Proteomics in Cytoscape | Automation presentations | Presentation modules | 
+| [Introduction](#introduction) | [Visualization](#visualization) | [Automation](#automation) | [Modules](#modules) | 
+| :---: | :---: | :---: | :---: |
+| ![Introduction](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png "Introduction") | ![Visualization](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_eye_70_0_f17605_none.png "Visualization") | ![Automation](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-mfizz_2-3_script_70_0_f17605_none.png "Automation") | ![Modules](https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/material-icons_3-0-1_view-module_70_0_f17605_none.png "Modules") | 
+| Introductory presentations | Visualization of networks and data | Automation presentations | Presentation modules | 
 
 # Join the Community
 ### Create your own Cytoscape protocol
@@ -93,11 +93,19 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 
 # Presentations
 ## Introduction
+Basic introductions to network biology and Cytoscape for a variety of research applications. This is a great place to start if you are new to the _joy of networks_.
+
 |[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2018-ucsf.html#/) - UCSF/CCMI/Gladstone, San Francisco, Jun 2018|
 | :--- |
 | Cytoscape and Network Biology: an Introduction. Review of the major applications of network biology; introduction to finding relevant networks and pathways; data import; network analyses; network layout and visualization. |
 
+|[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/embo-ppi-2018-rome#/) - EMBO, Rome, October 2018|
+| :--- |
+| Computational analysis of protein-protein interactions: Sequences, networks and diseases. |
+
 ## Visualization 
+These talks focus on the challenge of data visualization and the benefits of using networks to meet these challenges. Cytoscape provides a tons of features dedicated to network visualization.
+
 |[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2018-sib#/) - SIB, Lausanne, November 2018|
 | :--- |
 | Data Visualization with Cytoscape. Understand the major applications of network biology; Import your data into Cytoscape; Learn some approaches to effective network visualizations; Master network layouts and data visualization; Learn some of the advanced features of network visualization in Cytoscape; Know where to find relevant Cytoscape apps and tutorials. |
@@ -110,21 +118,20 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Visualizing and Analyzing Biological Networks with STRING and Cytoscape. |
 
-## Proteomics
-|[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/embo-ppi-2018-rome#/) - EMBO, Rome, October 2018|
-| :--- |
-| Computational analysis of protein-protein interactions: Sequences, networks and diseases. |
-
 ## Automation
+These presentations cover how to access and control Cytoscape programmatically through the CyREST interface, for example via the RCy3 package for R.
+
 |[Advanced Automation in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2018-sib.html#/) - SIB, Lausanne, October 2018|
 | :--- |
 | Programmatic control over Cytoscape; Integrate Cytoscape into bioinformatics pipelines; Publish, share and export networks online. |
 
-|[Cytoscape Automation in R using Rcy3](https://cytoscape.org/cytoscape-tutorials/presentations/bioc2018_Rcy3_intro.html#/) - BioC, 2018, Toronto|
+|[Cytoscape Automation in R using RCy3](https://cytoscape.org/cytoscape-tutorials/presentations/bioc2018_Rcy3_intro.html#/) - BioC, 2018, Toronto|
 | :--- |
 | Cytoscape Automation in R using Rcy3 |
 
 ## Modules
+These modular sets of slides cover isolated topics and are meant to be resused and combined into proper presentations (like the ones listed above). Browse these before you make your own and please consider contributing your presentation modules here for others to reuse.
+
 | [Intro to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/modules/intro-cytoscape/index.html#/) |
 | :--- |
 | Introduction to Cytoscape including Cytoscape Apps, network and data loading and exporting visualizations. |
@@ -172,6 +179,8 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 |[PPI Data Sources](https://cytoscape.org/cytoscape-tutorials/presentations/modules/data-sources/index.html#/)|
 | :--- |
 | PPI Data Sources. Reviews public sources of PPI data, including relevant experimental techniques, computational techniques and public repositories. |
+
+***
 
 ### Questions
 
