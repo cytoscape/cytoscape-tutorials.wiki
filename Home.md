@@ -2,9 +2,13 @@
 
 [Cytoscape](http://www.cytoscape.org/) is an open source bioinformatics platform for visualizing molecular interaction networks and integrating these with expression profiles and other high throughput data sets.  This is a collection of protocols, tutorials and workflows for Cytoscape and Cytoscape Apps, ranging from introductory training to advanced analysis.
 
-Our protocols are organized into categories below. Complete listings are available here:  **[presentations](https://cytoscape.github.io/cytoscape-tutorials/contents/#/presentations)**,   **[modules](https://cytoscape.github.io/cytoscape-tutorials/contents/#/modules)** and **[protocols](https://cytoscape.github.io/cytoscape-tutorials/contents/#/protocols)**. For automation examples, check out the **[collection of scripted workflows](https://github.com/cytoscape/cytoscape-automation/tree/master/for-scripters)**.
+Sources of additional introductory materials:
+* [Cytoscape manual](http://manual.cytoscape.org)
+* [Cytoscape YouTube channel](https://www.youtube.com/channel/UCv6auk9FK4NgXiXiqrDLccw)
+* [Documentation for users](https://cytoscape.org/documentation_users.html)
 
-For Cytoscape automation documentation and sample scripts, see [Cytoscape automation home](https://github.com/cytoscape/cytoscape-automation/wiki)
+For Cytoscape automation documentation and sample scripts, see [Cytoscape automation home](http://automation.cytoscape.org).
+
 # Getting Started
 | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Tour of Cytoscape](https://cytoscape.github.io/cytoscape-tutorials/protocols/tour-of-cytoscape/#/) | 
 | :--- |
