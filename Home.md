@@ -77,6 +77,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | This tutorial describes how to load expression data from a spreadsheet, and how to link it to already loaded networks. |
 
+| [Identifier Mapping](https://cytoscape.org/cytoscape-tutorials/protocols/identifier-mapping/#/) |
+| :--- |
+| This protocol will show you how to map or translate identifiers from one database to another, to facilitate data visualization. |
+
 ## Network Analysis
 | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/functional-enrichment/#/) |
 | :--- |
