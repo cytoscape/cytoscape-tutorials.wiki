@@ -94,6 +94,18 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :-- |
 | A step-by-step protocol explaining how to complete pathway enrichment analysis using [g:Profiler](https://biit.cs.ut.ee/gprofiler/) (filtered gene list) and [GSEA](http://software.broadinstitute.org/gsea/index.jsp) (unfiltered, whole genome, ranked gene list), followed by visualization and interpretation using [EnrichmentMap](http://apps.cytoscape.org/apps/enrichmentmap) in Cytoscape.|
 
+| [Variant Data Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/variant-data-analysis/#/)|
+| :-- |
+| Demonstrates network retrieval from the STRING database, basic analysis, TCGA data loading and visualization.|
+
+| [Differentially Expressed Genes Network Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/differentially-expressed-genes/#/)|
+| :-- |
+| Describes a network analysis workflow in Cytoscape for a set of differentially expressed genes. Includes retrieving relevant networks, network functional enrichment analysis and integration and visualization of experimental data.|
+
+| [Affinity purification-mass spectrometry network analysis](https://cytoscape.org/cytoscape-tutorials/protocols/AP-MS-network-analysis/#/)|
+| :-- |
+| This protocol describes how to use data from an affinity purification-mass spectrometry experiment to to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations.|
+
 ## Exporting and Publishing
 | [Saving Results](https://cytoscape.github.io/cytoscape-tutorials/protocols/saving-results/#/) |
 | :--- |
