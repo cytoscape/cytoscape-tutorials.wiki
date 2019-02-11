@@ -102,7 +102,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :-- |
 | Describes a network analysis workflow in Cytoscape for a set of differentially expressed genes. Includes retrieving relevant networks, network functional enrichment analysis and integration and visualization of experimental data.|
 
-| [Affinity purification-mass spectrometry network analysis](https://cytoscape.org/cytoscape-tutorials/protocols/AP-MS-network-analysis/#/)|
+| [Affinity Purification-Mass Spectrometry Network Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/AP-MS-network-analysis/#/)|
 | :-- |
 | This protocol describes how to use data from an affinity purification-mass spectrometry experiment to to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations.|
 
