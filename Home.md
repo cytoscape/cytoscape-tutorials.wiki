@@ -115,7 +115,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 ## Introduction
 Basic introductions to network biology and Cytoscape for a variety of research applications. This is a great place to start if you are new to the _joy of networks_.
 
-|[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2019-ucsf.html#/) - UCSF/CCMI/Gladstone, San Francisco, Feb 2019|
+|[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2019-ucsf.html#/) - UCSF/CCMI/Gladstone, San Francisco, February 2019|
 | :--- |
 | An introduction to Network Biology and how to use Cytoscape. Review of the major applications of network biology; How to finding relevant networks and pathways; Importing your data; Network analyses, layout and visualization; Example workflows. |
 
@@ -126,9 +126,9 @@ Basic introductions to network biology and Cytoscape for a variety of research a
 ## Visualization 
 These talks focus on the challenge of data visualization and the benefits of using networks to meet these challenges. Cytoscape provides a tons of features dedicated to network visualization.
 
-|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2018-sib#/) - SIB, Lausanne, November 2018|
+|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2019-ucsf#/) - UCSF/Bakar/Gladstone, San Francisco, February 2019|
 | :--- |
-| Data Visualization with Cytoscape. Understand the major applications of network biology; Import your data into Cytoscape; Learn some approaches to effective network visualizations; Master network layouts and data visualization; Learn some of the advanced features of network visualization in Cytoscape; Know where to find relevant Cytoscape apps and tutorials. |
+| Dive deeper into data visualization with Cytoscape. Learn some approaches to effective communication through network visualizations; Master network layouts and data visualization; Learn some of the new, advanced visualization features of Cytoscape; Know where to find relevant Cytoscape apps and tutorials. |
 
 |[Network Visualization](https://cytoscape.org/cytoscape-tutorials/presentations/network-visualization.html#/) - Flatiron Institute, New York, October 2017|
 | :--- |
