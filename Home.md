@@ -69,13 +69,13 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | Overview of using Custom Graphics to add graphs, charts and other graphics to nodes. |
 
 ## Importing Networks and Tables
-| [Loading Network Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/loading-network-data/#/) | 
+| [Loading Networks](https://cytoscape.github.io/cytoscape-tutorials/protocols/loading-networks/#/) | 
 | :--- |
 | This tutorial describes the details of importing an existing network and applying a layout. | 
 
-| [Loading Omics Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/loading-omics-data/#/) | 
+| [Importing Data From Tables](https://cytoscape.github.io/cytoscape-tutorials/protocols/importing-data-from-tables/#/) | 
 | :--- |
-| This tutorial describes how to load expression data from a spreadsheet, and how to link it to already loaded networks. |
+| This tutorial describes how to import expression data from a spreadsheet, and how to link it to already loaded networks. |
 
 | [Identifier Mapping](https://cytoscape.org/cytoscape-tutorials/protocols/identifier-mapping/#/) |
 | :--- |
