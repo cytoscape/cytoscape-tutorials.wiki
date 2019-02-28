@@ -51,7 +51,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Presents a basic workflow for visualizing experimental data on pathways from WikiPathways and using the built-in ID mapping functionality of Cytoscape to support data overlays. | 
 
-| [Legend Creator](https://cytoscape.org/cytoscape-tutorials/protocols/legend-creator/#/) |
+| [Legend Creator](https://cytoscape.github.io/cytoscape-tutorials/protocols/legend-creator/#/) |
 | :--- |
 | Describes how to use the Legend Creator App to generate legends representing the visual mappings used in network visualizations. |
 
