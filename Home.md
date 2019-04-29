@@ -81,6 +81,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | This tutorial describes how to import expression data from a spreadsheet, and how to link it to already loaded networks. |
 
+| [Importing Network From Table](https://cytoscape.org/cytoscape-tutorials/protocols/importing-network-from-table/#/) | 
+| :--- |
+| This tutorial describes how to import a network from tabular data. |
+
 | [Identifier Mapping](https://cytoscape.org/cytoscape-tutorials/protocols/identifier-mapping/#/) |
 | :--- |
 | This protocol will show you how to map or translate identifiers from one database to another, to facilitate data visualization. |
