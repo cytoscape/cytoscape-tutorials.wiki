@@ -6,7 +6,6 @@ Sources of additional introductory materials:
 * [Cytoscape manual](http://manual.cytoscape.org)
 * [Cytoscape YouTube channel](https://www.youtube.com/channel/UCv6auk9FK4NgXiXiqrDLccw)
 * [Documentation for users](https://cytoscape.org/documentation_users.html)
-* <a href="https://cytoscape.org/documentation_users.html" title="Documentation for users" target="_blank">Documentation for users</a>
 
 
 For Cytoscape automation documentation and sample scripts, see [Cytoscape automation home](http://automation.cytoscape.org).
