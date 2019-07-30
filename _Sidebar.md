@@ -1,4 +1,4 @@
-####  [Cytoscape](http://www.cytoscape.org/)
+####  [Cytoscape website](http://www.cytoscape.org/)
 
 ### Additional introductory materials
 * #### [Cytoscape manual](http://manual.cytoscape.org)
