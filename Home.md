@@ -3,7 +3,7 @@
 # Getting Started
 | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Tour of Cytoscape](https://cytoscape.github.io/cytoscape-tutorials/protocols/tour-of-cytoscape/#/) | 
 | :--- |
-| **New to Cytoscape?** Our "Tour of Cytoscape" tutorial gives you a high-level introduction to Cytoscape's capabilities and features, and directs you to detailed training content for each step. |
+| **New to Cytoscape?** This tutorial gives you a high-level introduction to Cytoscape's capabilities and features, and directs you to detailed training content for each step. |
 
 ### Recommended Exercises
 | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/#/) | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Differentially Expressed Genes](https://cytoscape.org/cytoscape-tutorials/protocols/differentially-expressed-genes/#/) | 
