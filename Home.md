@@ -42,6 +42,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Presents a basic workflow for visualizing experimental data on pathways from WikiPathways and using the built-in ID mapping functionality of Cytoscape to support data overlays. | 
 
+| [EnrichmentMap Pipeline](https://cytoscape.github.io/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/)|
+| :-- |
+| A step-by-step protocol explaining how to complete pathway enrichment analysis using [g:Profiler](https://biit.cs.ut.ee/gprofiler/) (filtered gene list) and [GSEA](http://software.broadinstitute.org/gsea/index.jsp) (unfiltered, whole genome, ranked gene list), followed by visualization and interpretation using [EnrichmentMap](http://apps.cytoscape.org/apps/enrichmentmap) in Cytoscape.|
+
 | [Legend Creator](https://cytoscape.github.io/cytoscape-tutorials/protocols/legend-creator/#/) |
 | :--- |
 | Describes how to use the Legend Creator App to generate legends representing the visual mappings used in network visualizations. |
