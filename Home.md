@@ -93,6 +93,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :-- |
 | This protocol describes how to use data from an affinity purification-mass spectrometry experiment to to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations.|
 
+| [Protein Interaction Analysis Using Cytoscape and NDEx](https://cytoscape.org/cytoscape-tutorials/protocols/protein-interaction-network-analysis-Cytoscape-NDEx/#/)|
+| :-- |
+| This protocol describes how to use Cytoscape, NDEx, and NDEx Integrated Query (IQuery) to work with protein interaction data. It covers some of the same topics as the AP-MS protocol above, starting with the same dataset but describes the use of NDEx, coupled with IQuery, as a source of reference networks, relevant pathways, and drug, disease, and tissue-association information, plus the use of NDEx as means for storing and sharing analysis results.|
+
 | [Variant Data Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/variant-data-analysis/#/)|
 | :-- |
 | Demonstrates network retrieval from the STRING database, basic analysis, TCGA data loading and visualization.|
