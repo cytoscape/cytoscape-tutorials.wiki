@@ -122,9 +122,13 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 ## Introduction
 Basic introductions to network biology and Cytoscape for a variety of research applications. This is a great place to start if you are new to the _joy of networks_.
 
-|[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2020-ucsf.html#/) - University of California at San Francisco, 12 February 2020|
+|[Introduction to Cytoscape for Biologists](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2020-ucsf.html#/) - University of California at San Francisco, 12 February 2020|
 | :--- |
 | An introduction to Network Biology and how to use Cytoscape. Review of the major applications of network biology; How to finding relevant networks and pathways; Importing your data; Network analyses, layout and visualization; Example workflows. |
+
+|[Introduction to Cytoscape for Computer Scientists](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-cs-2020-ucsf.html#/) - University of California at San Francisco, 21 February 2020|
+| :--- |
+| An introduction to Network Biology and how to develop applications in the Cytoscape Ecosytem. Review of the major applications of network biology; Introduction to Cytoscape and network analysis and visualization; Focus on describing the desktop, scripting and cloud-based ecosystem, including how to develop your own applications within the ecosystem. |
 
 |[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2019b-ucsf.html#/) - University of California at San Francisco, October 2019|
 | :--- |
