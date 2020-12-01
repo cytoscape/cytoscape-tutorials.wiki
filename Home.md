@@ -50,7 +50,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Describes how to use the Legend Creator App to generate legends representing the visual mappings used in network visualizations. |
 
-| [Cytoscape and NDEx](https://cytoscape.github.io/cytoscape-tutorials/tree/gh-pages/protocols/cytoscape-and-ndex/#/) | 
+| [Cytoscape and NDEx](https://github.com/cytoscape/cytoscape-tutorials/tree/gh-pages/protocols/cytoscape-and-ndex) | 
 | :--- |
 | In this tutorial, you will learn how to finding networks in NDEx, load networks and export networks to NDEx. |
 
