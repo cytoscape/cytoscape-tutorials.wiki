@@ -117,7 +117,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 |  Presents a functional enrichment workflow, including: Finding networks and pathways, integrating and exploring data, performing and displaying functional enrichment analysis. |
 
-| [Pathway Figure Gene Set Analysis](https://github.com/cytoscape/cytoscape-tutorials/tree/gh-pages/protocols/pathway-figure-gene-set-analysis/#/)
+| [Pathway Figure Gene Set Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/pathway-figure-gene-set-analysis/#/)
 | :--- | 
 | This protocol describes how to visualize data on the gene set extracted from a published pathway figure, create a network from it, perform functional enrichment, and include the original figure for comparison. |
 
