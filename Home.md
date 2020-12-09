@@ -63,10 +63,6 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. |
 
-| [Visualizing Data](https://cytoscape.github.io/cytoscape-tutorials/protocols/mapping-data/#/) |
-| :--- | 
-| Outlines the common use of expression data in Cytoscape to set the visual attributes of the nodes in a network. The result is a powerful visualization, portraying functional relation and experimental response at the same time. |
-
 | [Network Layout](https://cytoscape.github.io/cytoscape-tutorials/protocols/network-layout/#/) |
 | :--- | 
 | Overview of automatic layout algorithms in Cytoscape and how to apply layouts. |
