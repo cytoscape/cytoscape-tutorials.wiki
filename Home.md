@@ -71,6 +71,42 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- | 
 | Overview of using Custom Graphics to add graphs, charts and other graphics to nodes. |
 
+| [Advanced Visualization: Adjusting the View](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-view/#/) |
+| :--- | 
+| A short protocol describing how to adjust the network view. |
+
+| [Advanced Visualization: Style Properties](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-style-properties/#/) |
+| :--- | 
+| A short protocol describing advanced style options. |
+
+| [Advanced Visualization: Working with Palettes](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-palettes/#/) |
+| :--- | 
+| A short protocol describing how to work with color palettes. |
+
+| [Advanced Visualization: Tuning Layouts](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-tuning-layouts/#/) |
+| :--- | 
+| A short protocol describing how to tune layout algorithms. |
+
+| [Advanced Visualization: Node Position](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-node-position/#/) |
+| :--- | 
+| A short protocol describing the use of node position. |
+
+| [Advanced Visualization: Graphics](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-graphics/#/) |
+| :--- | 
+| A short protocol describing how to add graphics to nodes. |
+
+| [Advanced Visualization: Working with Annotations](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-annotations/#/) |
+| :--- | 
+| A short protocol describing how to add annotations in Cytoscape. |
+
+| [Advanced Visualization: Animations](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-animation/#/) |
+| :--- | 
+| A short protocol describing how to use animations in Cytoscape. |
+
+| [Advanced Visualization: Font Properties](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-font-properties/#/) |
+| :--- | 
+| A short protocol reviewing options for font properties. |
+
 ## Importing Networks and Tables
 | [Loading Networks](https://cytoscape.github.io/cytoscape-tutorials/protocols/loading-networks/#/) | 
 | :--- |
