@@ -153,6 +153,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- | 
 | This protocol describes how to visualize data on the gene set extracted from a published pathway figure, create a network from it, perform functional enrichment, and include the original figure for comparison. |
 
+| [scNetViz - Single-cell RNASeq analysis](https://cytoscape.org/cytoscape-tutorials/protocols/scnetviz-single-cell-rnaseq-analysis/#/)
+| :--- | 
+| This tutorial includes two basic use cases, working with data from the EMBL-EBI Single Cell Expression Atlas, or local data. After loading the data into Cytoscape from local files or through the browser, we will generate plots from the data, perform differential expression analysis, generating networks from the top genes, and functionally characterize and visualize the networks. |
+
 | [Filtering by Selection](https://cytoscape.github.io/cytoscape-tutorials/protocols/filtering-by-selection/#/) |
 | :--- | 
 | Introduction to techniques for filtering and editing a network, such as applying filters to remove low-confidence edges, and performing basic network edits. |
