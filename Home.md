@@ -43,7 +43,7 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | Presents a basic workflow for visualizing experimental data on pathways from WikiPathways and using the built-in ID mapping functionality of Cytoscape to support data overlays. | 
 
 | [EnrichmentMap Pipeline](https://cytoscape.github.io/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/)|
-| :-- |
+| :--- |
 | A step-by-step protocol explaining how to complete pathway enrichment analysis using [g:Profiler](https://biit.cs.ut.ee/gprofiler/) (filtered gene list) and [GSEA](http://software.broadinstitute.org/gsea/index.jsp) (unfiltered, whole genome, ranked gene list), followed by visualization and interpretation using [EnrichmentMap](http://apps.cytoscape.org/apps/enrichmentmap) in Cytoscape.|
 
 | [Legend Creator](https://cytoscape.github.io/cytoscape-tutorials/protocols/legend-creator/#/) |
@@ -70,6 +70,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | [Custom Graphics and Labels](https://cytoscape.github.io/cytoscape-tutorials/protocols/custom-enhanced-graphics-style/#/) |
 | :--- | 
 | Overview of using Custom Graphics to add graphs, charts and other graphics to nodes. |
+
+| [Group Nodes](https://cytoscape.github.io/cytoscape-tutorials/protocols/group-nodes/#/) |
+| :--- |
+| Overview of how to use node grouping functions to manipulate graphs. |
 
 | [Advanced Visualization: Adjusting the View](https://cytoscape.org/cytoscape-tutorials/protocols/advanced-view/#/) |
 | :--- | 
@@ -126,23 +130,27 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 
 ## Network Analysis
 | [Differentially Expressed Genes Network Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/differentially-expressed-genes/#/)|
-| :-- |
+| :--- |
 | Describes a network analysis workflow in Cytoscape for a set of differentially expressed genes. Includes retrieving relevant networks, network functional enrichment analysis and integration and visualization of experimental data.|
 
 | [Affinity Purification-Mass Spectrometry Network Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/AP-MS-network-analysis/#/)|
-| :-- |
+| :--- |
 | This protocol describes how to use data from an affinity purification-mass spectrometry experiment to to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations.|
 
+| [RNA-Seq Data Network Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/rna-seq-data-analysis/#/)|
+| :--- |
+| Describes a network analysis workflow for differentially expressed genes from an RNA-Seq experiment.|
+
 | [Protein Interaction Analysis Using Cytoscape and NDEx](https://cytoscape.org/cytoscape-tutorials/protocols/protein-interaction-network-analysis-Cytoscape-NDEx/#/)|
-| :-- |
+| :--- |
 | This protocol describes how to use Cytoscape, NDEx, and NDEx Integrated Query (IQuery) to work with protein interaction data. It covers some of the same topics as the AP-MS protocol above, starting with the same dataset but describes the use of NDEx, coupled with IQuery, as a source of reference networks, relevant pathways, and drug, disease, and tissue-association information, plus the use of NDEx as means for storing and sharing analysis results.|
 
 | [Variant Data Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/variant-data-analysis/#/)|
-| :-- |
+| :--- |
 | Demonstrates network retrieval from the STRING database, basic analysis, TCGA data loading and visualization.|
 
 | [EnrichmentMap Pipeline](https://cytoscape.github.io/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/)|
-| :-- |
+| :--- |
 | A step-by-step protocol explaining how to complete pathway enrichment analysis using [g:Profiler](https://biit.cs.ut.ee/gprofiler/) (filtered gene list) and [GSEA](http://software.broadinstitute.org/gsea/index.jsp) (unfiltered, whole genome, ranked gene list), followed by visualization and interpretation using [EnrichmentMap](http://apps.cytoscape.org/apps/enrichmentmap) in Cytoscape.|
 
 | [Functional Enrichment](https://cytoscape.github.io/cytoscape-tutorials/protocols/functional-enrichment/#/) |
