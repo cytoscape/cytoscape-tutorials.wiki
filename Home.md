@@ -189,7 +189,7 @@ Basic introductions to network biology and Cytoscape for a variety of research a
 ## Visualization 
 These talks focus on the challenge of data visualization and the benefits of using networks to meet these challenges. Cytoscape provides a tons of features dedicated to network visualization.
 
-|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2020-ucsf.html#/) - University of California at San Francisco, February 2020|
+|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2021-ucsf.html#/) - University of California at San Francisco, 09 March 2021|
 | :--- |
 | Dive deeper into data visualization with Cytoscape. Learn some approaches to effective communication through network visualizations; Master network layouts and data visualization; Learn some of the new, advanced visualization features of Cytoscape; Know where to find relevant Cytoscape apps and tutorials. |
 
