@@ -186,10 +186,6 @@ Basic introductions to network biology and Cytoscape for a variety of research a
 | :--- |
 | An introduction to Network Biology and how to develop applications in the Cytoscape Ecosytem. Review of the major applications of network biology; Introduction to Cytoscape and network analysis and visualization; Focus on describing the desktop, scripting and cloud-based ecosystem, including how to develop your own applications within the ecosystem. |
 
-|[Data Analysis & Visualization in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2019b-ucsf.html#/) - University of California at San Francisco, October 2019|
-| :--- |
-| Computational analysis of protein-protein interactions: Sequences, networks and diseases. |
-
 ## Visualization 
 These talks focus on the challenge of data visualization and the benefits of using networks to meet these challenges. Cytoscape provides a tons of features dedicated to network visualization.
 
