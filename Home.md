@@ -6,9 +6,9 @@
 | **New to Cytoscape?** This tutorial gives you a high-level introduction to Cytoscape's capabilities and features, and directs you to detailed training content for each step. |
 
 ### Recommended Exercises
-| <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/#/) | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Differentially Expressed Genes](https://cytoscape.org/cytoscape-tutorials/protocols/differentially-expressed-genes/#/) | 
-| :--- | :--- |
-| Presents a scenario of how expression data can be assessed in the context of networks to tell a biological story through data visualization. | Describes a network analysis workflow in Cytoscape for a set of differentially expressed genes. Includes retrieving relevant networks, network functional enrichment analysis and integration and visualization of experimental data. |
+| <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/#/) | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[RNA-Seq Data Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/rna-seq-data-analysis/#/) | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Differentially Expressed Genes](https://cytoscape.org/cytoscape-tutorials/protocols/differentially-expressed-genes/#/) | 
+| :--- | :--- | :--- |
+| Evaluating expression data in the context of networks. | Workflow for network analysis of differentially expressed genes from an RNA-Seq experiment. | Network analysis workflow for differentially expressed genes. |
 
 # [Protocols](#protocols-1)
 | [Cytoscape Apps](#cytoscape-apps) | [Data Visualization](#data-visualization) | [Importing Data](#importing-networks-and-tables) | [Network Analysis](#network-analysis) | [Exporting and Publishing](#exporting-and-publishing)  |
