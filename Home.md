@@ -46,6 +46,10 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | :--- |
 | A step-by-step protocol explaining how to complete pathway enrichment analysis using [g:Profiler](https://biit.cs.ut.ee/gprofiler/) (filtered gene list) and [GSEA](http://software.broadinstitute.org/gsea/index.jsp) (unfiltered, whole genome, ranked gene list), followed by visualization and interpretation using [EnrichmentMap](http://apps.cytoscape.org/apps/enrichmentmap) in Cytoscape.|
 
+| [scNetViz - Single-cell RNASeq analysis](https://cytoscape.org/cytoscape-tutorials/protocols/scnetviz-single-cell-rnaseq-analysis/#/)
+| :--- | 
+| This tutorial includes two basic use cases, working with data from the EMBL-EBI Single Cell Expression Atlas, or local data. After loading the data into Cytoscape from local files or through the browser, we will generate plots from the data, perform differential expression analysis, generating networks from the top genes, and functionally characterize and visualize the networks. |
+
 | [Legend Creator](https://cytoscape.github.io/cytoscape-tutorials/protocols/legend-creator/#/) |
 | :--- |
 | Describes how to use the Legend Creator App to generate legends representing the visual mappings used in network visualizations. |
@@ -160,10 +164,6 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 | [Pathway Figure Gene Set Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/pathway-figure-gene-set-analysis/#/)
 | :--- | 
 | This protocol describes how to visualize data on the gene set extracted from a published pathway figure, create a network from it, perform functional enrichment, and include the original figure for comparison. |
-
-| [scNetViz - Single-cell RNASeq analysis](https://cytoscape.org/cytoscape-tutorials/protocols/scnetviz-single-cell-rnaseq-analysis/#/)
-| :--- | 
-| This tutorial includes two basic use cases, working with data from the EMBL-EBI Single Cell Expression Atlas, or local data. After loading the data into Cytoscape from local files or through the browser, we will generate plots from the data, perform differential expression analysis, generating networks from the top genes, and functionally characterize and visualize the networks. |
 
 | [Filtering by Selection](https://cytoscape.github.io/cytoscape-tutorials/protocols/filtering-by-selection/#/) |
 | :--- | 
