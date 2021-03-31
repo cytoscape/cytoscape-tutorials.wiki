@@ -201,6 +201,10 @@ These talks focus on the challenge of data visualization and the benefits of usi
 | :--- |
 | Visualizing and Analyzing Biological Networks with STRING and Cytoscape. |
 
+|[Single Cell Network Visualization](https://docs.google.com/presentation/d/1ll7wNyUAyfA52gj5A5w3TTA3lCw4ufcllTWCzIJLKPk/edit?usp=sharing) - Gladstone & University of California San Francisco, March 2021|
+| :--- |
+| With the scNetViz app, you can access single-cell RNA-seq datasets from EBI and HCA atlases or load your own count matrixes and then generate cell plots (tSNE, UMAP), perform differential expression (DE) analysis, generate heatmaps and violin plots, and reconstruct interaction networks from your top DE genes per cluster or category. Data overlay and enrichment analysis in Cytoscape is also facilitated by the app. |
+
 ## Automation
 These presentations cover how to access and control Cytoscape programmatically through the CyREST interface, for example via the RCy3 package for R.
 
