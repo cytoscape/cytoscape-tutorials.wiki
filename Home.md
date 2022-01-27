@@ -182,7 +182,7 @@ Basic introductions to network biology and Cytoscape for a variety of research a
 | :--- |
 | An introduction to Cytoscape as part of the ISMB/ECCB tutorial on Reproducible omics data analysis workflows. |
 
-|[Introduction to Cytoscape for Biologists](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2021b-ucsf.html#/) - University of California at San Francisco, 23 August 2021|
+|[Introduction to Cytoscape for Biologists](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2022-ucsf.html#/) - University of California at San Francisco, 01 February 2022|
 | :--- |
 | An introduction to Network Biology and how to use Cytoscape. Review of the major applications of network biology; How to finding relevant networks and pathways; Importing your data; Network analyses, layout and visualization; Example workflows. |
 
