@@ -178,11 +178,11 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 ## Introduction
 Basic introductions to network biology and Cytoscape for a variety of research applications. This is a great place to start if you are new to the _joy of networks_.
 
-|[Introduction to Cytoscape for Biologists](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2022-ucsf.html#/) - University of California at San Francisco, 01 February 2022|
+|[Introduction to Cytoscape and Network Biology](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2022-ucsf.html#/) - University of California at San Francisco, 01 February 2022|
 | :--- |
 | An introduction to Network Biology and how to use Cytoscape. Review of the major applications of network biology; How to finding relevant networks and pathways; Importing your data; Network analyses, layout and visualization; Example workflows. |
 
-|[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2021-ismb.html#/) - ISMB/ECCB 2021, July 22-23, 2021|
+|[Introduction to Cytoscape for Omics Analysis](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2021-ismb.html#/) - ISMB/ECCB 2021, July 22-23, 2021|
 | :--- |
 | An introduction to Cytoscape as part of the ISMB/ECCB tutorial on Reproducible omics data analysis workflows. |
 
