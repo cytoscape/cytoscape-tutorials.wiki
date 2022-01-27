@@ -178,22 +178,18 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 ## Introduction
 Basic introductions to network biology and Cytoscape for a variety of research applications. This is a great place to start if you are new to the _joy of networks_.
 
-|[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2021-ismb.html#/) - ISMB/ECCB 2021, July 22-23, 2021|
-| :--- |
-| An introduction to Cytoscape as part of the ISMB/ECCB tutorial on Reproducible omics data analysis workflows. |
-
 |[Introduction to Cytoscape for Biologists](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2022-ucsf.html#/) - University of California at San Francisco, 01 February 2022|
 | :--- |
 | An introduction to Network Biology and how to use Cytoscape. Review of the major applications of network biology; How to finding relevant networks and pathways; Importing your data; Network analyses, layout and visualization; Example workflows. |
 
-|[Introduction to Cytoscape for Computer Scientists](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-cs-2020-ucsf.html#/) - University of California at San Francisco, 21 February 2020|
+|[Introduction to Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2021-ismb.html#/) - ISMB/ECCB 2021, July 22-23, 2021|
 | :--- |
-| An introduction to Network Biology and how to develop applications in the Cytoscape Ecosytem. Review of the major applications of network biology; Introduction to Cytoscape and network analysis and visualization; Focus on describing the desktop, scripting and cloud-based ecosystem, including how to develop your own applications within the ecosystem. |
+| An introduction to Cytoscape as part of the ISMB/ECCB tutorial on Reproducible omics data analysis workflows. |
 
 ## Visualization 
 These talks focus on the challenge of data visualization and the benefits of using networks to meet these challenges. Cytoscape provides a tons of features dedicated to network visualization.
 
-|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2021-ucsf.html#/) - University of California at San Francisco, 09 March 2021|
+|[Data visualization with Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/data-visualization-2022-ucsf.html#/) - University of California at San Francisco, 07 February 2022|
 | :--- |
 | Dive deeper into data visualization with Cytoscape. Learn some approaches to effective communication through network visualizations; Master network layouts and data visualization; Learn some of the new, advanced visualization features of Cytoscape; Know where to find relevant Cytoscape apps and tutorials. |
 
