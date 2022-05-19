@@ -206,9 +206,9 @@ These talks focus on the challenge of data visualization and the benefits of usi
 | With the scNetViz app, you can access single-cell RNA-seq datasets from EBI and HCA atlases or load your own count matrixes and then generate cell plots (tSNE, UMAP), perform differential expression (DE) analysis, generate heatmaps and violin plots, and reconstruct interaction networks from your top DE genes per cluster or category. Data overlay and enrichment analysis in Cytoscape is also facilitated by the app. |
 
 ## Automation
-These presentations cover how to access and control Cytoscape programmatically through the CyREST interface, for example via the RCy3 package for R. Also check out Cytoscape's [collection of automation scripts and notebooks](http://automation.cytoscape.org/).
+These presentations cover how to access and control Cytoscape programmatically through the CyREST interface, via RCy3 (R) and py4cytoscape (Python). Also check out Cytoscape's [collection of automation scripts and notebooks](http://automation.cytoscape.org/).
 
-|[Advanced Automation in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2021-ucsf.html#/) - Gladstone/UCSF, San Francisco, November 2021|
+|[Advanced Automation in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2022-ucsf.html#/) - Gladstone/UCSF, San Francisco, May 2022|
 | :--- |
 | Learn how to access and control Cytoscape from R or any programming language. Integrate Cytoscape into your bioinformatics pipelines involving any type of data and network analysis or visualization challenge. |
 
