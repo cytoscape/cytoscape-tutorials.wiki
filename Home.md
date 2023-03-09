@@ -60,15 +60,15 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 
 | [Cytoscape and NDEx](https://htmlpreview.github.io/?https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/protocols/cytoscape-and-ndex/index.html#/) | 
 | :--- |
-| In this tutorial, you will learn how to finding networks in NDEx, load networks and export networks to NDEx. |
+| In this tutorial, you will learn how to find networks in NDEx, load networks into Cytoscape and export networks to NDEx. |
 
 | [Cytoscape Ecosystem Tutorial](https://htmlpreview.github.io/?https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/protocols/cytoscape-ecosystem-tutorial/index.html#/) | 
 | :--- |
-| Cytoscape is a well-known bioinformatics tool for displaying and exploring biological networks. The Cytoscape Ecosytem extends beyond the desktop software to include web apps (like cytoscape.js), community-contributed collections of networks (NDEx) and apps (AppStore), and the CyREST programmatic interface. Programmatic access and interactive display via R, Python and JS enable a braod range of applications in network analysis and visualization, leveraging the Cytoscape Ecosystem. |
+| Cytoscape is a well-known bioinformatics tool for displaying and exploring biological networks. The Cytoscape Ecosystem extends beyond the desktop software to include web apps (like cytoscape.js), community-contributed collections of networks (NDEx) and apps (AppStore), and the CyREST programmatic interface. Programmatic access and interactive display via R, Python and JS enable a broad range of applications in network analysis and visualization, leveraging the Cytoscape Ecosystem. |
 
 | [clusterMaker App](https://htmlpreview.github.io/?https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/protocols/clustermaker-app/index.html#/) | 
 | :--- |
-| This tutorial describes how to use the clusterMaker app for clustering, dimensionality reduction and ranking. |
+| The clusterMaker app provides functionality for clustering, dimensionality reduction and ranking. This tutorial describes how the various algorithms can be used together to explore a data set and how to integrate it with other Cytoscape apps and capabilities, using two types of data; protein-protein interaction data from the STRING database, and expression data from a yeast heat shock experiment. |
 
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/#/) | 
