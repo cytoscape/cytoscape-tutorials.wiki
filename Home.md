@@ -64,7 +64,11 @@ You can produce PDFs of any protocol by simply appending ```?print-pdf``` to the
 
 | [Cytoscape Ecosystem Tutorial](https://htmlpreview.github.io/?https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/protocols/cytoscape-ecosystem-tutorial/index.html#/) | 
 | :--- |
-| Cytoscape is a well-known bioinformatics tool for displaying and exploring biological networks. The Cytoscape Ecosytem extends beyond the desktop software to include web apps (like cytoscape.js), community-contributed collections of networks (NDEx) and apps (AppStore), and the CyREST programmatic interface. Programmatic access and interactive display via R, Python and JS enable a braod range of applications in network anlaysis and visualization, leveraging the Cytoscape Ecosystem. |
+| Cytoscape is a well-known bioinformatics tool for displaying and exploring biological networks. The Cytoscape Ecosytem extends beyond the desktop software to include web apps (like cytoscape.js), community-contributed collections of networks (NDEx) and apps (AppStore), and the CyREST programmatic interface. Programmatic access and interactive display via R, Python and JS enable a braod range of applications in network analysis and visualization, leveraging the Cytoscape Ecosystem. |
+
+| [clusterMaker App](https://htmlpreview.github.io/?https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/protocols/clustermaker-app/index.html#/) | 
+| :--- |
+| This tutorial describes how to use the clusterMaker app for clustering, dimensionality reduction and ranking. |
 
 ## Data Visualization
 | [Basic Data Visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/#/) | 
