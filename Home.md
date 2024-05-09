@@ -216,7 +216,7 @@ These talks focus on the challenge of data visualization and the benefits of usi
 ## Automation
 These presentations cover how to access and control Cytoscape programmatically through the CyREST interface, via RCy3 (R) and py4cytoscape (Python). Also check out Cytoscape's [collection of automation scripts and notebooks](http://automation.cytoscape.org/).
 
-|[Advanced Automation in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2023-ucsf.html#/) - Virtual, San Francisco, May 2023|
+|[Advanced Automation in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2024.html#/) - Virtual, San Francisco, May 2024|
 | :--- |
 | Learn how to access and control Cytoscape from R and Python. Integrate Cytoscape into your bioinformatics pipelines involving any type of data and network analysis or visualization challenge. |
 
