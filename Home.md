@@ -194,6 +194,11 @@ Basic introductions to network biology and Cytoscape for a variety of research a
 | :--- |
 | An introduction to Cytoscape as part of the ISMB/ECCB tutorial on Reproducible omics data analysis workflows. |
 
+
+|[C3 Bootcamp - Protein Day](https://cytoscape.org/cytoscape-tutorials/presentations/c3-networks-proteins-2025.html#/) - UCSF, November 6 2025|
+| :--- |
+| An introduction to proteomics, networks and Cytoscape. |
+
 ## Visualization 
 These talks focus on the challenge of data visualization and the benefits of using networks to meet these challenges. Cytoscape provides a tons of features dedicated to network visualization.
 
