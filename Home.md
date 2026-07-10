@@ -203,6 +203,10 @@ Basic introductions to network biology and Cytoscape for a variety of research a
 | :--- |
 | An introduction to proteomics, networks and Cytoscape. |
 
+|[Introduction to Cytoscape and Network Biology](https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-2026-ismb.html#/) - ISMB, July 12, 2026|
+| :--- |
+| Part 1/2 of Tutorial IP6: Network Biology Workflows with Cytoscape and NDEx: Visualization, Analysis, Sharing, Automation, and Apps |
+
 ## Visualization 
 These talks focus on the challenge of data visualization and the benefits of using networks to meet these challenges. Cytoscape provides a tons of features dedicated to network visualization.
 
@@ -232,6 +236,11 @@ These presentations cover how to access and control Cytoscape programmatically t
 |[Cytoscape Automation in R using RCy3](https://cytoscape.org/cytoscape-tutorials/presentations/bioc2018_Rcy3_intro.html#/) - BioC, 2018, Toronto|
 | :--- |
 | Cytoscape Automation in R using Rcy3 |
+
+|[Advanced Automation in Cytoscape](https://cytoscape.org/cytoscape-tutorials/presentations/advanced-automation-2026-ismb.html#/) - ISMB, July 12, 2026|
+| :--- |
+| Part 2/2 of Tutorial IP6: Network Biology Workflows with Cytoscape and NDEx: Visualization, Analysis, Sharing, Automation, and Apps |
+
 
 ## Modules
 These modular sets of slides cover isolated topics and are meant to be resused and combined into proper presentations (like the ones listed above). Browse these before you make your own and please consider contributing your presentation modules here for others to reuse.
